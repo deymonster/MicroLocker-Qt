@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>x.png</file>
+        <file>calc.bmp</file>
+        <file>clear.png</file>
+        <file>arrow.png</file>
+        <file>Lock4.png</file>
+    </qresource>
+</RCC>

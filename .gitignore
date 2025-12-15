@@ -1,0 +1,33 @@
+# Скомпилированные файлы и зависимости
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.app
+*.exe
+MicroLocker
+
+# Генерируемые файлы Qt (MOC, UI, Resources)
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Makefile*
+
+# Папки сборки
+build/
+build-*/
+debug/
+release/
+
+# Настройки пользователя QtCreator (ОБЯЗАТЕЛЬНО скрывать)
+*.pro.user
+*.pro.user.*
+.qmake.stash
+.qtcreator/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
